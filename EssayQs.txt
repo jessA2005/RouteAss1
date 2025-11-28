@@ -1,0 +1,50 @@
+**1
+forEach only works with arrays and array-like objects.
+doesnt support break/continue.
+returns undefined
+for..of works for any iterable like arrays, strings, maps, sets...
+it supports break/continue
+doesnt return anything as it's a statement, not a method.
+
+**2
+Hoisting is how javascript moves declarations to the top of their scope during compilation and before code execution,
+
+for example: 
+console.log(x) => gives undefined not error
+var x =5
+console.log(x) => gives 5
+this is because it's interpreted as:
+var x;
+console.log(x)
+x=5
+console.log(x)
+
+function hoisting: function declarations are fully hoisted
+//let and const arent hoisted
+
+Temporal Dead Zone => it's the period between when a variable is hoisted and when it's initialized
+during that time, accessing the variable gives a ReferenceError
+ex:
+
+//TDZ for a start
+console.log(a) => ref error
+//TDZ end
+let a=10
+console.log(a)
+
+**3
+== compares variable values while === compares value and type
+
+**4
+the code in try, which is risky code that may result an error, is executed and as soon as an error occurs the code in catch starts execution. this prevents
+the code from stopping at a certain error.
+
+5**
+conversion is when I change a variable type, for example:
+const a = "13";
+console.log(String(a))
+coersion is when javascript converts a datatype in certain instances, like:
+const a="16";
+console.log(a/4);
+due to coersion , a is converted to a number and the displayed result is 4 (number)
+
